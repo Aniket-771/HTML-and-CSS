@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Forms</title>
+</head>
+<body>
+    <form action="/submit" method="post">
+    <action get></action>
+    <label>Courses Interested:</label><br>
+    <input type="checkbox" name="courses" value="html">HTML
+    <input type="checkbox" name="courses" value="css">CSS
+    <input type="checkbox" name="courses" value="JavaScript">JavaScript
+    <br><br>
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male">Male
+    <input type="radio" name="gender" value="female">Female
+    <input type="radio" name="gender" value="others">others
+    <br><br>
+    <label>Country:</label>
+    <select name="country">
+    <option value="india">India</option></select>
+    <br><br>
+
+    <label>Address:</label><br>
+    <textarea name="address" cols="40" rows="4"></textarea> <br><br>
+    
+    <label>Upload File:</label>
+    <button type="file">Choose File</button> <br><br>
+    <label>Experience(0 to 52):</label>
+    <input type="range" name="experience" min="0" max="10"><br><br>
+    <input type="submit" value="Submit Form">
+    <input type="reset" value="Reset Form">
+    <button type="button" onclick="alert('You clicked on button')">Click me</button>
+
+</form>
+</body>
+</html>
